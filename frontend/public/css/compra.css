@@ -1,0 +1,148 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F9F6F3;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    width: 425px;
+    padding: 20px;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .logo img {
+    width: 120px;
+    margin-right: 10px;
+  }
+  
+  .barra {
+    width: 130px;
+    height: 4px;
+    background-color: #1179BE;
+    margin: 5px 0 8px 0;
+    border-radius: 2px;
+  }
+  
+  .subtitle {
+    color: #444;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  h2 {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  .resumo .pagamento {
+    margin-top: 20px;
+    text-align: left;
+  }
+  
+  
+  .resumo {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .resumo .linha {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+    font-size: 14px;
+  }
+  
+  .resumo .total {
+    font-weight: 600;
+    color: #000000;
+    border-top: 1px solid #eee;
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+  
+  .pagamento {
+    margin-bottom: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  
+  .opcoes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  width: 260px;
+  margin-left: 1px;
+    
+  }
+  
+  .opcao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    border-radius: 20px;
+    background: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    justify-content: flex-start;
+    box-shadow: 0 6px 6px rgba(0, 0, 0, 0.05);
+  
+    
+    width: 100%;
+  }
+  
+.opcao.selecionada {
+    background: #1179BE;
+    color: #fff;
+  }
+  
+  .opcao:hover {
+    border-color: #ffffff;
+  }
+  
+  
+  .icon {
+    width: 22px;
+    height: 22px;
+  }
+  
+  .btn-finalizar {
+    background: #F3A223; 
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff; 
+    width: 260px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0 auto; 
+}
+
+.btn-finalizar:hover {
+    opacity: 0.9; 
+}
